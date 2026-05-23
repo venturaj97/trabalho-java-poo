@@ -1,10 +1,19 @@
 # Trabalho de Java - POO
 
-Projeto acadêmico em Java para a disciplina de Programação Orientada a Objetos.
+Projeto desenvolvido para a disciplina de Programação Orientada a Objetos utilizando Java.
 
-1. Clone o repositório:
-`git clone https://github.com/venturaj97/trabalho-java-poo.git`
+## Funcionalidades
 
-2. Abra o projeto na sua IDE (IntelliJ, Eclipse, etc.).
+- Aplicação dos conceitos de POO
+- Utilização de classes e objetos
+- Herança
+- Encapsulamento
+- Polimorfismo
 
-3. Execute a classe principal (`Main.java`).
+## Tecnologias utilizadas
+
+- Java
+
+## Objetivo
+
+O projeto foi desenvolvido com foco no aprendizado e prática dos conceitos de Programação Orientada a Objetos.
